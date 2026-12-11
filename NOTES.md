@@ -15,12 +15,6 @@
 
 ### その2 複数の列を指定する
 
-<a id="note-sql-2-2"></a>
-
-#### ✅ 問2-2 ProductID・ProductName・Price
-
-> nn
-
 <a id="note-sql-2-5"></a>
 
 #### ✅ 問2-5 同じ列を 2 回取り出す（商品）
