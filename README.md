@@ -14,7 +14,7 @@
 
 📅 学習日数 **4 日**　🔥 連続学習 **2 日**　🕒 最終更新 2026-12-13
 
-📒 これまでに学んだことは [学びノート（NOTES.md）](NOTES.md) にまとめています（9 件）。
+📒 これまでに学んだことは [学びノート（NOTES.md）](NOTES.md) にまとめています（10 件）。
 
 💻 自分で書いた解答は [解答集（SOLUTIONS.md）](SOLUTIONS.md) にまとめています（6 問）。
 
@@ -356,7 +356,7 @@
 - ✅ 問4-2 身長の半分 — [📝 メモ](NOTES.md#note-sql-4-2) — [💻 解答](SOLUTIONS.md#sol-sql-4-2)
 - ✅ 問4-3 体重の 3 倍引く 50 — [📝 メモ](NOTES.md#note-sql-4-3) — [💻 解答](SOLUTIONS.md#sol-sql-4-3)
 - ✅ 問4-4 （価格＋100）の 30% — [📝 メモ](NOTES.md#note-sql-4-4) — [💻 解答](SOLUTIONS.md#sol-sql-4-4)
-- ✅ 問4-5 （数量＋200）÷3 — [💻 解答](SOLUTIONS.md#sol-sql-4-5)
+- ✅ 問4-5 （数量＋200）÷3 — [📝 メモ](NOTES.md#note-sql-4-5) — [💻 解答](SOLUTIONS.md#sol-sql-4-5)
 
 </details>
 
