@@ -9,20 +9,20 @@
 | 🐍 [『プログラミング学習シリーズ Python ゼロからはじめるプログラミング』（翔泳社）](https://www.shoeisha.co.jp/book/detail/9784798169460) | `░░░░░░░░░░` | 0 / 32 |
 | 📘 [『Pythonチュートリアル 第4版』（オライリー・ジャパン）](https://www.oreilly.co.jp/books/9784873119359/) | `░░░░░░░░░░` | 0 / 71 |
 | 📈 [『Pythonによるあたらしいデータ分析の教科書 第3版』（翔泳社）](https://www.shoeisha.co.jp/book/detail/9784798191027) | `░░░░░░░░░░` | 0 / 62 |
-| 🗄️ [『SQL書き方ドリル 改訂第4版』（技術評論社）](https://gihyo.jp/book/2025/978-4-297-14673-3) | `███░░░░░░░` | 21 / 74 |
+| 🗄️ [『SQL書き方ドリル 改訂第4版』（技術評論社）](https://gihyo.jp/book/2025/978-4-297-14673-3) | `███░░░░░░░` | 22 / 74 |
 | 📊 [『SQLデータ分析・活用入門』（ソシム）](https://www.socym.co.jp/book/1226) | `░░░░░░░░░░` | 0 / 108 |
 
 📅 学習日数 **4 日**　🔥 連続学習 **2 日**　🕒 最終更新 2026-12-13
 
 📒 これまでに学んだことは [学びノート（NOTES.md）](NOTES.md) にまとめています（9 件）。
 
-💻 自分で書いた解答は [解答集（SOLUTIONS.md）](SOLUTIONS.md) にまとめています（5 問）。
+💻 自分で書いた解答は [解答集（SOLUTIONS.md）](SOLUTIONS.md) にまとめています（6 問）。
 
 ## 🗓️ 学習ログ
 
 | 日付 | 取り組んだ問題 | 新しくクリア |
 |---|:-:|:-:|
-| [2026-12-13](logs/2026-12-13.md) | 5 | 5 |
+| [2026-12-13](logs/2026-12-13.md) | 6 | 6 |
 | [2026-12-12](logs/2026-12-12.md) | 14 | 11 |
 | [2026-12-10](logs/2026-12-10.md) | 2 | 1 |
 | [2026-12-09](logs/2026-12-09.md) | 5 | 4 |
@@ -314,7 +314,7 @@
 
 </details>
 
-<details><summary><h2>🗄️ SQL書き方ドリル のクリア状況（21 / 74）</h2></summary>
+<details><summary><h2>🗄️ SQL書き方ドリル のクリア状況（22 / 74）</h2></summary>
 
 <details><summary><b>その1 データを取り出す</b>（5 / 6）</summary>
 
@@ -349,14 +349,14 @@
 
 </details>
 
-<details><summary><b>その4 列の値に対して演算を行う</b>（5 / 6）</summary>
+<details><summary><b>その4 列の値に対して演算を行う</b>（6 / 6）</summary>
 
 - ✅ 問4-0 税込価格で一覧を出してくれ — [📝 メモ](NOTES.md#note-sql-4-0) — [💻 解答](SOLUTIONS.md#sol-sql-4-0)
 - ✅ 問4-1 給与の 15% — [📝 メモ](NOTES.md#note-sql-4-1) — [💻 解答](SOLUTIONS.md#sol-sql-4-1)
 - ✅ 問4-2 身長の半分 — [📝 メモ](NOTES.md#note-sql-4-2) — [💻 解答](SOLUTIONS.md#sol-sql-4-2)
 - ✅ 問4-3 体重の 3 倍引く 50 — [📝 メモ](NOTES.md#note-sql-4-3) — [💻 解答](SOLUTIONS.md#sol-sql-4-3)
 - ✅ 問4-4 （価格＋100）の 30% — [📝 メモ](NOTES.md#note-sql-4-4) — [💻 解答](SOLUTIONS.md#sol-sql-4-4)
-- ⬜ 問4-5 （数量＋200）÷3
+- ✅ 問4-5 （数量＋200）÷3 — [💻 解答](SOLUTIONS.md#sol-sql-4-5)
 
 </details>
 
