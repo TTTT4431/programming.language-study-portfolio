@@ -14,9 +14,7 @@
 
 📅 学習日数 **4 日**　🔥 連続学習 **2 日**　🕒 最終更新 2026-12-13
 
-📒 これまでに学んだことは [学びノート（NOTES.md）](NOTES.md) にまとめています（10 件）。
-
-💻 自分で書いた解答は [解答集（SOLUTIONS.md）](SOLUTIONS.md) にまとめています（6 問）。
+📒 問題の要約・自分の解答・学んだことは [学びノート（NOTES.md）](NOTES.md) にまとめています（10 問）。
 
 ## 🗓️ 学習ログ
 
@@ -318,7 +316,7 @@
 
 <details><summary><b>その1 データを取り出す</b>（5 / 6）</summary>
 
-- ✅ 問1-0 顧客一覧を出してくれ — [📝 メモ](NOTES.md#note-sql-1-0)
+- ✅ 問1-0 顧客一覧を出してくれ — [📒 学びノート](NOTES.md#note-sql-1-0)
 - ✅ 問1-1 Customers の Address 列
 - ✅ 問1-2 Products の ProductName 列
 - ✅ 問1-3 Products の Price 列
@@ -334,29 +332,29 @@
 - ✅ 問2-2 ProductID・ProductName・Price
 - ✅ 問2-3 EmployeeName・Email・Height
 - ✅ 問2-4 同じ列を 2 回取り出す（顧客）
-- ✅ 問2-5 同じ列を 2 回取り出す（商品） — [📝 メモ](NOTES.md#note-sql-2-5)
+- ✅ 問2-5 同じ列を 2 回取り出す（商品） — [📒 学びノート](NOTES.md#note-sql-2-5)
 
 </details>
 
 <details><summary><b>その3 列に別名をつける</b>（6 / 6）</summary>
 
-- ✅ 問3-0 項目の名前がわからない — [📝 メモ](NOTES.md#note-sql-3-0)
+- ✅ 問3-0 項目の名前がわからない — [📒 学びノート](NOTES.md#note-sql-3-0)
 - ✅ 問3-1 社員名という別名
 - ✅ 問3-2 顧客コードと顧客名
 - ✅ 問3-3 商品コード・商品名・価格
 - ✅ 問3-4 同じ列に 2 つの別名
-- ✅ 問3-5 社員名・メールアドレス・連絡先 — [📝 メモ](NOTES.md#note-sql-3-5)
+- ✅ 問3-5 社員名・メールアドレス・連絡先 — [📒 学びノート](NOTES.md#note-sql-3-5)
 
 </details>
 
 <details><summary><b>その4 列の値に対して演算を行う</b>（6 / 6）</summary>
 
-- ✅ 問4-0 税込価格で一覧を出してくれ — [📝 メモ](NOTES.md#note-sql-4-0) — [💻 解答](SOLUTIONS.md#sol-sql-4-0)
-- ✅ 問4-1 給与の 15% — [📝 メモ](NOTES.md#note-sql-4-1) — [💻 解答](SOLUTIONS.md#sol-sql-4-1)
-- ✅ 問4-2 身長の半分 — [📝 メモ](NOTES.md#note-sql-4-2) — [💻 解答](SOLUTIONS.md#sol-sql-4-2)
-- ✅ 問4-3 体重の 3 倍引く 50 — [📝 メモ](NOTES.md#note-sql-4-3) — [💻 解答](SOLUTIONS.md#sol-sql-4-3)
-- ✅ 問4-4 （価格＋100）の 30% — [📝 メモ](NOTES.md#note-sql-4-4) — [💻 解答](SOLUTIONS.md#sol-sql-4-4)
-- ✅ 問4-5 （数量＋200）÷3 — [📝 メモ](NOTES.md#note-sql-4-5) — [💻 解答](SOLUTIONS.md#sol-sql-4-5)
+- ✅ 問4-0 税込価格で一覧を出してくれ — [📒 学びノート](NOTES.md#note-sql-4-0)
+- ✅ 問4-1 給与の 15% — [📒 学びノート](NOTES.md#note-sql-4-1)
+- ✅ 問4-2 身長の半分 — [📒 学びノート](NOTES.md#note-sql-4-2)
+- ✅ 問4-3 体重の 3 倍引く 50 — [📒 学びノート](NOTES.md#note-sql-4-3)
+- ✅ 問4-4 （価格＋100）の 30% — [📒 学びノート](NOTES.md#note-sql-4-4)
+- ✅ 問4-5 （数量＋200）÷3 — [📒 学びノート](NOTES.md#note-sql-4-5)
 
 </details>
 
