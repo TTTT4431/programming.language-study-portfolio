@@ -544,6 +544,36 @@ WHERE
 > 「SaleDate の表記は「2007-06-01」ここで、SaleIDが選択リストとわかった。
 > 問題文を読むときは消去法で読んでいきたい。
 
+<a id="note-sql-8-5"></a>
+
+#### ✅ 問8-5 身長 170 以上かつ体重 60 以上
+
+**問題の要約**
+
+> テーブル Employees から Height が 170 以上、Weight が 60 以上の EmployeeName、Height、Weight を取り出す。
+
+**自分の解答**（2026-12-16 に正解）
+
+```sql
+SELECT
+ EmployeeName
+,Height
+,Weight
+FROM
+ Employees
+WHERE
+ Height >= 170
+AND
+ Weight >= 60
+;
+```
+
+**学んだこと**
+
+> この章最後の問題。
+> WHERE句にANDをつけるの忘れてた。
+> ANDをつけるように気をつけていきたい。
+
 [↑ 目次へ](#toc)
 
 ---
