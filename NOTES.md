@@ -52,7 +52,7 @@ print(minutes * 7, '分')
 
 出典：[『SQL書き方ドリル 改訂第4版』（技術評論社）](https://gihyo.jp/book/2025/978-4-297-14673-3)
 
-表示するデータベース：**🪶 SQLite（22 問）** ｜ [🐬 MySQL（0 問）](NOTES-mysql.md#book-sql) ｜ [🐘 PostgreSQL（0 問）](NOTES-postgres.md#book-sql) ｜ [🔴 Oracle（0 問）](NOTES-oracle.md#book-sql) ｜ [🟦 SQL Server（0 問）](NOTES-mssql.md#book-sql)
+表示するデータベース：**🪶 SQLite（23 問）** ｜ [🐬 MySQL（0 問）](NOTES-mysql.md#book-sql) ｜ [🐘 PostgreSQL（0 問）](NOTES-postgres.md#book-sql) ｜ [🔴 Oracle（0 問）](NOTES-oracle.md#book-sql) ｜ [🟦 SQL Server（0 問）](NOTES-mssql.md#book-sql)
 
 ### その1 データを取り出す
 
@@ -659,10 +659,27 @@ WHERE
 
 #### ✅ 問9-3 株式会社を含まない顧客数
 
+**問題の要約**
+
+> テーブル Customers から CustomerName に '株式会社' を含まないレコードの件数を求めなさい。
+
+**自分の解答（🪶 SQLite）**（2026-12-18 に正解）
+
+```sql
+SELECT
+  COUNT(*) AS 顧客数
+FROM
+  Customers
+WHERE
+  CustomerName
+        NOT LIKE '%株式会社%'
+;
+```
+
 **学んだこと**
 
 > 含まないコードを最初は「LIKE NOT」と書いてしまった。
-> 調べてみたら、英語の会話表現（It's not like〜）」かで覚え方がスッキリした。次回解くときはは気をつけたい。
+> 調べてみたら、英語の会話表現（It's not like〜）」かで覚え方がスッキリした。次回解くときは気をつけたい。
 
 [↑ 目次へ](#toc)
 

@@ -21,7 +21,7 @@
 
 出典：[『SQL書き方ドリル 改訂第4版』（技術評論社）](https://gihyo.jp/book/2025/978-4-297-14673-3)
 
-表示するデータベース：[🪶 SQLite（22 問）](NOTES.md#book-sql) ｜ [🐬 MySQL（0 問）](NOTES-mysql.md#book-sql) ｜ **🐘 PostgreSQL（0 問）** ｜ [🔴 Oracle（0 問）](NOTES-oracle.md#book-sql) ｜ [🟦 SQL Server（0 問）](NOTES-mssql.md#book-sql)
+表示するデータベース：[🪶 SQLite（23 問）](NOTES.md#book-sql) ｜ [🐬 MySQL（0 問）](NOTES-mysql.md#book-sql) ｜ **🐘 PostgreSQL（0 問）** ｜ [🔴 Oracle（0 問）](NOTES-oracle.md#book-sql) ｜ [🟦 SQL Server（0 問）](NOTES-mssql.md#book-sql)
 
 まだ 🐘 PostgreSQL で解いて載せた問題はありません。
 
