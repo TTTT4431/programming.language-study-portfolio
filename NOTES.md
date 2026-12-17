@@ -56,7 +56,7 @@ print(minutes * 7, '分')
 
 <details><summary><b>📋 どのデータベースで解いたか</b>（押すと開きます。✅ を押すと、その答えへ移動します）</summary>
 
-合計：🪶 SQLite 23 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
+合計：🪶 SQLite 24 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
 
 <details><summary><b>その4 列の値に対して演算を行う</b>（6 問）</summary>
 
@@ -112,7 +112,7 @@ print(minutes * 7, '分')
 
 </details>
 
-<details><summary><b>その9 ある条件でレコードを絞り込む（2）</b>（4 問）</summary>
+<details><summary><b>その9 ある条件でレコードを絞り込む（2）</b>（5 問）</summary>
 
 | 問題 | 🪶 SQLite | 🐬 MySQL | 🐘 PostgreSQL | 🔴 Oracle | 🟦 SQL Server |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -120,6 +120,7 @@ print(minutes * 7, '分')
 | 問9-1 株式会社を含む顧客名 | [✅](#note-sql-9-1) | – | – | – | – |
 | 問9-2 「ー」を含む社員の平均身長 | [✅](#note-sql-9-2) | – | – | – | – |
 | 問9-3 株式会社を含まない顧客数 | [✅](#note-sql-9-3) | – | – | – | – |
+| 問9-5 株式会社以外で江戸川区の顧客 | [✅](#note-sql-9-5) | – | – | – | – |
 
 </details>
 
@@ -127,7 +128,7 @@ print(minutes * 7, '分')
 
 **🛢️ データベースごとの答え**（名前を押すと開きます）
 
-<details><summary><h3>🪶 SQLite（23 問）</h3></summary>
+<details><summary><h3>🪶 SQLite（24 問）</h3></summary>
 
 <details><summary><b>その1 データを取り出す</b>（1 問）</summary>
 
@@ -667,7 +668,7 @@ AND
 
 </details>
 
-<details><summary><b>その9 ある条件でレコードを絞り込む（2）</b>（5 問）</summary>
+<details><summary><b>その9 ある条件でレコードを絞り込む（2）</b>（6 問）</summary>
 
 <a id="note-sql-9-0"></a>
 
@@ -781,6 +782,32 @@ WHERE
 > LIKEの打ち方わかった。
 > 文章からどれが列名であるかも感覚掴めてきた。
 > どんどん問題を解いて感覚を掴んでいきたい。
+
+<a id="note-sql-9-5"></a>
+
+#### ✅ 問9-5 株式会社以外で江戸川区の顧客
+
+**問題の要約**
+
+> テーブル Customers から CustomerName に '株式会社' を含まず、Address に '江戸川区' を含むレコードを取り出しなさい。
+
+**自分の解答（🪶 SQLite）**（2026-12-18 に正解）
+
+```sql
+SELECT
+ *
+FROM
+ Customers
+WHERE
+ CustomerName NOT LIKE '%株式会社%'
+AND
+ Address LIKE '%江戸川区%'
+;
+```
+
+**学んだこと**
+
+> レコードを取り出しなさい。のところで、SELECT *に気遣いないといけないのは今回で初めてなので今後気をつけようと思う。
 
 </details>
 
