@@ -19,7 +19,7 @@
 
 出典：[『プログラミング学習シリーズ Python ゼロからはじめるプログラミング』（翔泳社）](https://www.shoeisha.co.jp/book/detail/9784798169460)
 
-### 第1章 Python に触れる
+<details><summary><b>第1章 Python に触れる</b>（1 問）</summary>
 
 <a id="note-python-1-5"></a>
 
@@ -41,6 +41,8 @@ print(minutes * 7, '分')
 **学んだこと**
 
 > 「progate」やKaggleを少しかじっていた身からすれば問題なく解けた。
+
+</details>
 
 [↑ 目次へ](#toc)
 
