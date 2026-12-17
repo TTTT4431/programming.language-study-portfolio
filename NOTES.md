@@ -125,9 +125,9 @@ print(minutes * 7, '分')
 
 **🛢️ データベースごとの答え**（名前を押すと開きます）
 
-<details open><summary><h3>🪶 SQLite（23 問）</h3></summary>
+<details><summary><h3>🪶 SQLite（23 問）</h3></summary>
 
-<details open><summary><b>その1 データを取り出す</b>（1 問）</summary>
+<details><summary><b>その1 データを取り出す</b>（1 問）</summary>
 
 <a id="note-sql-1-0"></a>
 
@@ -140,7 +140,7 @@ print(minutes * 7, '分')
 
 </details>
 
-<details open><summary><b>その2 複数の列を指定する</b>（1 問）</summary>
+<details><summary><b>その2 複数の列を指定する</b>（1 問）</summary>
 
 <a id="note-sql-2-5"></a>
 
@@ -152,7 +152,7 @@ print(minutes * 7, '分')
 
 </details>
 
-<details open><summary><b>その3 列に別名をつける</b>（2 問）</summary>
+<details><summary><b>その3 列に別名をつける</b>（2 問）</summary>
 
 <a id="note-sql-3-0"></a>
 
@@ -172,7 +172,7 @@ print(minutes * 7, '分')
 
 </details>
 
-<details open><summary><b>その4 列の値に対して演算を行う</b>（6 問）</summary>
+<details><summary><b>その4 列の値に対して演算を行う</b>（6 問）</summary>
 
 <a id="note-sql-4-0"></a>
 
@@ -321,7 +321,7 @@ FROM
 
 </details>
 
-<details open><summary><b>その5 列同士で演算を行う</b>（2 問）</summary>
+<details><summary><b>その5 列同士で演算を行う</b>（2 問）</summary>
 
 <a id="note-sql-5-0"></a>
 
@@ -374,7 +374,7 @@ FROM
 
 </details>
 
-<details open><summary><b>その6 文字列の連結を行う</b>（5 問）</summary>
+<details><summary><b>その6 文字列の連結を行う</b>（5 問）</summary>
 
 <a id="note-sql-6-0"></a>
 
@@ -500,7 +500,7 @@ FROM
 
 </details>
 
-<details open><summary><b>その7 集合関数を使う</b>（3 問）</summary>
+<details><summary><b>その7 集合関数を使う</b>（3 問）</summary>
 
 <a id="note-sql-7-0"></a>
 
@@ -577,7 +577,7 @@ FROM
 
 </details>
 
-<details open><summary><b>その8 ある条件でレコードを絞り込む（1）</b>（3 問）</summary>
+<details><summary><b>その8 ある条件でレコードを絞り込む（1）</b>（3 問）</summary>
 
 <a id="note-sql-8-0"></a>
 
@@ -665,7 +665,7 @@ AND
 
 </details>
 
-<details open><summary><b>その9 ある条件でレコードを絞り込む（2）</b>（4 問）</summary>
+<details><summary><b>その9 ある条件でレコードを絞り込む（2）</b>（4 問）</summary>
 
 <a id="note-sql-9-0"></a>
 
