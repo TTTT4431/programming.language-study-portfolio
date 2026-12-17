@@ -601,6 +601,32 @@ WHERE
 > ここで、LIKEが出てきた。
 > 別名があまり分からなかったので、これから見極められるように勉強を進めていきたい。
 
+<a id="note-sql-9-1"></a>
+
+#### ✅ 問9-1 株式会社を含む顧客名
+
+**問題の要約**
+
+> テーブル Customers から CustomerName に '株式会社' を含む CustomerName を取り出しなさい。
+
+**自分の解答**（2026-12-18 に正解）
+
+```sql
+SELECT
+  CustomerName AS 会社名
+FROM
+  Customers
+WHERE
+  CustomerName
+            LIKE '%株式会社%'
+;
+```
+
+**学んだこと**
+
+> 「LIKE」「％」がでてきた。
+> 今も機能が曖昧なのでこの章で学んでいきたい。
+
 [↑ 目次へ](#toc)
 
 ---
