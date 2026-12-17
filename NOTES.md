@@ -125,7 +125,7 @@ print(minutes * 7, '分')
 
 **🛢️ データベースごとの答え**（名前を押すと開きます）
 
-<details open><summary><b>🪶 SQLite</b>（23 問）</summary>
+<details open><summary><h3>🪶 SQLite（23 問）</h3></summary>
 
 <details open><summary><b>その1 データを取り出す</b>（1 問）</summary>
 
@@ -774,25 +774,25 @@ WHERE
 
 </details>
 
-<details><summary><b>🐬 MySQL</b>（0 問）</summary>
+<details><summary><h3>🐬 MySQL（0 問）</h3></summary>
 
 まだ 🐬 MySQL で解いて載せた問題はありません。
 
 </details>
 
-<details><summary><b>🐘 PostgreSQL</b>（0 問）</summary>
+<details><summary><h3>🐘 PostgreSQL（0 問）</h3></summary>
 
 まだ 🐘 PostgreSQL で解いて載せた問題はありません。
 
 </details>
 
-<details><summary><b>🔴 Oracle</b>（0 問）</summary>
+<details><summary><h3>🔴 Oracle（0 問）</h3></summary>
 
 まだ 🔴 Oracle で解いて載せた問題はありません。
 
 </details>
 
-<details><summary><b>🟦 SQL Server</b>（0 問）</summary>
+<details><summary><h3>🟦 SQL Server（0 問）</h3></summary>
 
 まだ 🟦 SQL Server で解いて載せた問題はありません。
 
