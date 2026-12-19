@@ -56,7 +56,7 @@ print(minutes * 7, '分')
 
 <details><summary><b>📋 どのデータベースで解いたか</b>（押すと開きます。✅ を押すと、その答えへ移動します）</summary>
 
-合計：🪶 SQLite 26 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
+合計：🪶 SQLite 27 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
 
 <details><summary><b>その4 列の値に対して演算を行う</b>（6 問）</summary>
 
@@ -124,12 +124,13 @@ print(minutes * 7, '分')
 
 </details>
 
-<details><summary><b>その10 列の値に条件を設定する</b>（2 問）</summary>
+<details><summary><b>その10 列の値に条件を設定する</b>（3 問）</summary>
 
 | 問題 | 🪶 SQLite | 🐬 MySQL | 🐘 PostgreSQL | 🔴 Oracle | 🟦 SQL Server |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | 問10-0 単価別にランク付けしてみてくれ | [✅](#note-sql-10-0) | – | – | – | – |
 | 問10-1 身長でランク分け | [✅](#note-sql-10-1) | – | – | – | – |
+| 問10-2 給与額でランク分け | [✅](#note-sql-10-2) | – | – | – | – |
 
 </details>
 
@@ -137,7 +138,7 @@ print(minutes * 7, '分')
 
 **🛢️ データベースごとの答え**（名前を押すと開きます）
 
-<details><summary><h3>🪶 SQLite（26 問）</h3></summary>
+<details><summary><h3>🪶 SQLite（27 問）</h3></summary>
 
 <details><summary><b>その1 データを取り出す</b>（1 問）</summary>
 
@@ -820,7 +821,7 @@ AND
 
 </details>
 
-<details><summary><b>その10 列の値に条件を設定する</b>（2 問）</summary>
+<details><summary><b>その10 列の値に条件を設定する</b>（3 問）</summary>
 
 <a id="note-sql-10-0"></a>
 
@@ -884,6 +885,37 @@ FROM
 
 > 「列の値に条件を設定する」の問10-1に挑戦。CASE と END はセットで、先に両方書いておくと書き忘れない。
 > これが今日いちばんの学び。似た SQL を別のテーブルでも書いて試してみたい。
+
+<a id="note-sql-10-2"></a>
+
+#### ✅ 問10-2 給与額でランク分け
+
+**問題の要約**
+
+> Salary テーブルから、給与ID とランクを取り出す（CASE 式を使う）
+
+**自分の解答（🪶 SQLite）**（2026-12-20 に正解）
+
+```sql
+SELECT
+  SalaryID AS 給与ID
+, CASE
+    WHEN Amount < 150000 THEN 'D'
+    WHEN Amount < 300000 THEN 'C'
+    WHEN Amount < 500000 THEN 'B'
+    ELSE 'A'
+  END AS ランク
+FROM
+  Salary
+;
+```
+
+**学んだこと**
+
+> CASE式がまだ覚えられない。
+> 「else」がどんな意味か初めてしった。意味→「他に」
+> 「THEN」は、多分「そのとき」だと思う。
+> 覚えよう！
 
 </details>
 
