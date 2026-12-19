@@ -811,6 +811,25 @@ AND
 
 </details>
 
+<details><summary><b>その10 列の値に条件を設定する</b>（1 問）</summary>
+
+<a id="note-sql-10-0"></a>
+
+#### 🔄 問10-0 単価別にランク付けしてみてくれ
+
+**学んだこと**
+
+> CASE式の登場。
+> 初めて触るので、最初はほとんど意味わからず解いた。
+> CASE
+>     WHEN 条件1 THEN 値1
+>     WHEN 条件2 THEN 値2
+>     ELSE 値3
+> END
+> という「型」は、覚えた。
+
+</details>
+
 </details>
 
 <details><summary><h3>🐬 MySQL（0 問）</h3></summary>
