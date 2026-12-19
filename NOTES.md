@@ -56,7 +56,7 @@ print(minutes * 7, '分')
 
 <details><summary><b>📋 どのデータベースで解いたか</b>（押すと開きます。✅ を押すと、その答えへ移動します）</summary>
 
-合計：🪶 SQLite 24 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
+合計：🪶 SQLite 26 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
 
 <details><summary><b>その4 列の値に対して演算を行う</b>（6 問）</summary>
 
@@ -124,11 +124,20 @@ print(minutes * 7, '分')
 
 </details>
 
+<details><summary><b>その10 列の値に条件を設定する</b>（2 問）</summary>
+
+| 問題 | 🪶 SQLite | 🐬 MySQL | 🐘 PostgreSQL | 🔴 Oracle | 🟦 SQL Server |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| 問10-0 単価別にランク付けしてみてくれ | [✅](#note-sql-10-0) | – | – | – | – |
+| 問10-1 身長でランク分け | [✅](#note-sql-10-1) | – | – | – | – |
+
+</details>
+
 </details>
 
 **🛢️ データベースごとの答え**（名前を押すと開きます）
 
-<details><summary><h3>🪶 SQLite（24 問）</h3></summary>
+<details><summary><h3>🪶 SQLite（26 問）</h3></summary>
 
 <details><summary><b>その1 データを取り出す</b>（1 問）</summary>
 
@@ -811,11 +820,30 @@ AND
 
 </details>
 
-<details><summary><b>その10 列の値に条件を設定する</b>（1 問）</summary>
+<details><summary><b>その10 列の値に条件を設定する</b>（2 問）</summary>
 
 <a id="note-sql-10-0"></a>
 
-#### 🔄 問10-0 単価別にランク付けしてみてくれ
+#### ✅ 問10-0 単価別にランク付けしてみてくれ
+
+**問題の要約**
+
+> 商品テーブルの名前は Products です。商品テーブルの中に、商品名は ProductName という列が、単価は Price という列があります。ランク付けは、1000 円未満を「C」、1000 円以上 2000 円未満を「B」、それ以上を「A」とします。
+
+**自分の解答（🪶 SQLite）**（2026-12-19 に正解）
+
+```sql
+SELECT
+ ProductName AS 商品名
+,CASE
+  WHEN Price < 1000 THEN 'C'
+  WHEN Price < 2000 THEN 'B'
+  ELSE 'A'
+END AS ランク
+FROM
+ Products
+;
+```
 
 **学んだこと**
 
@@ -827,6 +855,35 @@ AND
 >     ELSE 値3
 > END
 > という「型」は、覚えた。
+
+<a id="note-sql-10-1"></a>
+
+#### ✅ 問10-1 身長でランク分け
+
+**問題の要約**
+
+> テーブル Employees を身長によって 160 未満を「A」、160 以上 170 未満を「B」、170 以上 180 未満を「C」、180 以上を「D」にランク分けし、EmployeeNameと「ランク」を表示
+
+**自分の解答（🪶 SQLite）**（2026-12-19 に正解）
+
+```sql
+SELECT
+  EmployeeName AS 社員名
+, CASE
+    WHEN Height < 160 THEN 'A'
+    WHEN Height < 170 THEN 'B'
+    WHEN Height < 180 THEN 'C'
+    ELSE 'D'
+  END AS ランク
+FROM
+  Employees
+;
+```
+
+**学んだこと**
+
+> 「列の値に条件を設定する」の問10-1に挑戦。CASE と END はセットで、先に両方書いておくと書き忘れない。
+> これが今日いちばんの学び。似た SQL を別のテーブルでも書いて試してみたい。
 
 </details>
 
