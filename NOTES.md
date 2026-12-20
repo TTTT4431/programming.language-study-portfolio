@@ -56,7 +56,7 @@ print(minutes * 7, '分')
 
 <details><summary><b>📋 どのデータベースで解いたか</b>（押すと開きます。✅ を押すと、その答えへ移動します）</summary>
 
-合計：🪶 SQLite 27 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
+合計：🪶 SQLite 29 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
 
 <details><summary><b>その4 列の値に対して演算を行う</b>（6 問）</summary>
 
@@ -124,13 +124,15 @@ print(minutes * 7, '分')
 
 </details>
 
-<details><summary><b>その10 列の値に条件を設定する</b>（3 問）</summary>
+<details><summary><b>その10 列の値に条件を設定する</b>（5 問）</summary>
 
 | 問題 | 🪶 SQLite | 🐬 MySQL | 🐘 PostgreSQL | 🔴 Oracle | 🟦 SQL Server |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | 問10-0 単価別にランク付けしてみてくれ | [✅](#note-sql-10-0) | – | – | – | – |
 | 問10-1 身長でランク分け | [✅](#note-sql-10-1) | – | – | – | – |
 | 問10-2 給与額でランク分け | [✅](#note-sql-10-2) | – | – | – | – |
+| 問10-3 体重でランク分け | [✅](#note-sql-10-3) | – | – | – | – |
+| 問10-4 数量でランク分け | [✅](#note-sql-10-4) | – | – | – | – |
 
 </details>
 
@@ -138,7 +140,7 @@ print(minutes * 7, '分')
 
 **🛢️ データベースごとの答え**（名前を押すと開きます）
 
-<details><summary><h3>🪶 SQLite（27 問）</h3></summary>
+<details><summary><h3>🪶 SQLite（29 問）</h3></summary>
 
 <details><summary><b>その1 データを取り出す</b>（1 問）</summary>
 
@@ -821,7 +823,7 @@ AND
 
 </details>
 
-<details><summary><b>その10 列の値に条件を設定する</b>（3 問）</summary>
+<details><summary><b>その10 列の値に条件を設定する</b>（5 問）</summary>
 
 <a id="note-sql-10-0"></a>
 
@@ -916,6 +918,58 @@ FROM
 > 「else」がどんな意味か初めてしった。意味→「他に」
 > 「THEN」は、多分「そのとき」だと思う。
 > 覚えよう！
+
+<a id="note-sql-10-3"></a>
+
+#### ✅ 問10-3 体重でランク分け
+
+**問題の要約**
+
+> テーブル Employees を体重によって 60 未満を「A」、60 以上 70 未満を「B」、70 以上 80 未満を「C」、80 以上を「D」にランク分けし、EmployeeName、ランクを表示
+
+**自分の解答（🪶 SQLite）**（2026-12-20 に正解）
+
+```sql
+SELECT
+  EmployeeName AS 社員名
+, CASE
+    WHEN Weight < 60 THEN 'A'
+    WHEN Weight < 70 THEN 'B'
+    WHEN Weight < 80 THEN 'C'
+    ELSE 'D'
+  END AS ランク
+FROM
+  Employees
+;
+```
+
+<a id="note-sql-10-4"></a>
+
+#### ✅ 問10-4 数量でランク分け
+
+**問題の要約**
+
+> テーブル Sales を Quantity によって、10 以上を「A」、10 未満を「B」にランク分けし、SaleID（「販売ID」という別名をつける）、ランクを表示
+
+**自分の解答（🪶 SQLite）**（2026-12-20 に正解）
+
+```sql
+SELECT
+ SaleID AS 販売ID
+  ,CASE
+   WHEN Quantity >= 10 THEN 'A'
+  ELSE 'B'
+ END AS ランク
+FROM
+ Sales
+;
+```
+
+**学んだこと**
+
+> 今の私にはちょっと難しい問題だ。
+> 「10 以上を「A」、10 未満を「B」にランク分け」の書き方を学んだ。
+> この問題は一瞬、2行で書くと思ったが、1行で書くのだとびっくりした。
 
 </details>
 
