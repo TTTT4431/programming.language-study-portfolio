@@ -56,7 +56,7 @@ print(minutes * 7, '分')
 
 <details><summary><b>📋 どのデータベースで解いたか</b>（押すと開きます。✅ を押すと、その答えへ移動します）</summary>
 
-合計：🪶 SQLite 33 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
+合計：🪶 SQLite 34 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
 
 <details><summary><b>その4 列の値に対して演算を行う</b>（6 問）</summary>
 
@@ -147,11 +147,19 @@ print(minutes * 7, '分')
 
 </details>
 
+<details><summary><b>その12 グループ単位で集計した結果を絞り込む（1）</b>（1 問）</summary>
+
+| 問題 | 🪶 SQLite | 🐬 MySQL | 🐘 PostgreSQL | 🔴 Oracle | 🟦 SQL Server |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| 問12-0 顧客数が3人以上の都道府県を教えてくれ | [✅](#note-sql-12-0) | – | – | – | – |
+
+</details>
+
 </details>
 
 **🛢️ データベースごとの答え**（名前を押すと開きます）
 
-<details><summary><h3>🪶 SQLite（33 問）</h3></summary>
+<details><summary><h3>🪶 SQLite（34 問）</h3></summary>
 
 <details><summary><b>その1 データを取り出す</b>（1 問）</summary>
 
@@ -1088,6 +1096,44 @@ GROUP BY
 > この章の最終問題は初回で正解にできた。
 > EmployeeIDの別名、COUNTの入れ忘れなし、集合関数、今までの間違ったところを間違えずに初回で正解にできた。
 > この調子で続けていきたい。
+
+</details>
+
+<details><summary><b>その12 グループ単位で集計した結果を絞り込む（1）</b>（1 問）</summary>
+
+<a id="note-sql-12-0"></a>
+
+#### ✅ 問12-0 顧客数が3人以上の都道府県を教えてくれ
+
+**問題の要約**
+
+> 「この前の都道府県別顧客数だけど、顧客数が 3 人以上の都道府県だけを出してくれ」  
+> 顧客テーブルの名前は Customers です。顧客テーブルの中に、都道府県は PrefecturalID という列があります。
+
+**自分の解答（🪶 SQLite）**（2026-12-22 に正解）
+
+```sql
+SELECT
+ PrefecturalID AS 都道府県
+,COUNT(*) AS 顧客数
+FROM
+ Customers
+GROUP BY
+ PrefecturalID
+HAVING
+ COUNT(*) >= 3
+;
+```
+
+**学んだこと**
+
+> HAVINGのを扱う章。
+> HAVING の合図になる言い方
+> 「〜数が ○ 以上の〜だけ」
+> 「合計が ○ を超える〜」
+> 「平均が ○ 未満の〜」
+> 「○ 件以上ある〜」
+> となるので、ほとんどがGROUPBYとセットになるのでは、、
 
 </details>
 
