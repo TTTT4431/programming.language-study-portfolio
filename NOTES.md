@@ -56,7 +56,7 @@ print(minutes * 7, '分')
 
 <details><summary><b>📋 どのデータベースで解いたか</b>（押すと開きます。✅ を押すと、その答えへ移動します）</summary>
 
-合計：🪶 SQLite 34 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
+合計：🪶 SQLite 36 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
 
 <details><summary><b>その4 列の値に対して演算を行う</b>（6 問）</summary>
 
@@ -147,11 +147,13 @@ print(minutes * 7, '分')
 
 </details>
 
-<details><summary><b>その12 グループ単位で集計した結果を絞り込む（1）</b>（1 問）</summary>
+<details><summary><b>その12 グループ単位で集計した結果を絞り込む（1）</b>（3 問）</summary>
 
 | 問題 | 🪶 SQLite | 🐬 MySQL | 🐘 PostgreSQL | 🔴 Oracle | 🟦 SQL Server |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | 問12-0 顧客数が3人以上の都道府県を教えてくれ | [✅](#note-sql-12-0) | – | – | – | – |
+| 問12-4 10 人以上いる血液型 | [✅](#note-sql-12-4) | – | – | – | – |
+| 問12-5 数量合計 100〜200 の商品 | [✅](#note-sql-12-5) | – | – | – | – |
 
 </details>
 
@@ -159,7 +161,7 @@ print(minutes * 7, '分')
 
 **🛢️ データベースごとの答え**（名前を押すと開きます）
 
-<details><summary><h3>🪶 SQLite（34 問）</h3></summary>
+<details><summary><h3>🪶 SQLite（36 問）</h3></summary>
 
 <details><summary><b>その1 データを取り出す</b>（1 問）</summary>
 
@@ -1099,7 +1101,7 @@ GROUP BY
 
 </details>
 
-<details><summary><b>その12 グループ単位で集計した結果を絞り込む（1）</b>（1 問）</summary>
+<details><summary><b>その12 グループ単位で集計した結果を絞り込む（1）</b>（3 問）</summary>
 
 <a id="note-sql-12-0"></a>
 
@@ -1134,6 +1136,58 @@ HAVING
 > 「平均が ○ 未満の〜」
 > 「○ 件以上ある〜」
 > となるので、ほとんどがGROUPBYとセットになるのでは、、
+
+<a id="note-sql-12-4"></a>
+
+#### ✅ 問12-4 10 人以上いる血液型
+
+**問題の要約**
+
+> n
+
+**自分の解答（🪶 SQLite）**（2026-12-25 に正解）
+
+```sql
+SELECT
+ BloodType AS 血液型
+,COUNT(*) AS データ件数
+FROM
+ Employees
+GROUP BY
+ BloodType
+HAVING
+ COUNT(*) >= 10
+```
+
+<a id="note-sql-12-5"></a>
+
+#### ✅ 問12-5 数量合計 100〜200 の商品
+
+**問題の要約**
+
+> テーブル Sales を ProductID でグループ化したとき、Quantity の合計が 100 以上かつ 200 以下の ProductID（別名は「商品ID」）、Quantity 合計（別名は「数量合計」）を表示
+
+**自分の解答（🪶 SQLite）**（2026-12-25 に正解）
+
+```sql
+SELECT
+ ProductID AS 商品ID
+,SUM(Quantity) AS 数量合計
+FROM
+ Sales
+GROUP BY
+ ProductID
+HAVING
+ SUM(Quantity) >= 100
+  AND
+ SUM(Quantity) <= 200
+```
+
+**学んだこと**
+
+> なぜか簡単にとけた。
+> COUNT(*)、HAVING、他も間違えることなく書けた。
+> 少し間違えそうになったのが2行の列を書く時の「,」を忘れるところだった。
 
 </details>
 
