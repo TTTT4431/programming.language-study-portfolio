@@ -56,7 +56,7 @@ print(minutes * 7, '分')
 
 <details><summary><b>📋 どのデータベースで解いたか</b>（押すと開きます。✅ を押すと、その答えへ移動します）</summary>
 
-合計：🪶 SQLite 36 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 0 問 ／ 🟦 SQL Server 0 問
+合計：🪶 SQLite 36 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 1 問 ／ 🟦 SQL Server 0 問
 
 <details><summary><b>その4 列の値に対して演算を行う</b>（6 問）</summary>
 
@@ -154,6 +154,14 @@ print(minutes * 7, '分')
 | 問12-0 顧客数が3人以上の都道府県を教えてくれ | [✅](#note-sql-12-0) | – | – | – | – |
 | 問12-4 10 人以上いる血液型 | [✅](#note-sql-12-4) | – | – | – | – |
 | 問12-5 数量合計 100〜200 の商品 | [✅](#note-sql-12-5) | – | – | – | – |
+
+</details>
+
+<details><summary><b>第3章 その1 副問い合わせを使う</b>（1 問）</summary>
+
+| 問題 | 🪶 SQLite | 🐬 MySQL | 🐘 PostgreSQL | 🔴 Oracle | 🟦 SQL Server |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| 問3-1-0 販売数量がゼロの商品を教えてくれ | – | – | – | [✅](#note-sql-3-1-0-oracle) | – |
 
 </details>
 
@@ -1205,6 +1213,20 @@ HAVING
 
 </details>
 
+<details><summary><b>第3章 その1 副問い合わせを使う</b>（1 問）</summary>
+
+<a id="note-sql-3-1-0"></a>
+
+#### 🔄 問3-1-0 販売数量がゼロの商品を教えてくれ
+
+**学んだこと**
+
+> ここからさらに難易度が上がった感じがする。
+> これかは含まれないもの、複数のテーブル、これらの要素が組み合わさった問題が出てくる。
+> 早く慣れてスラスラ解けるようになりたい
+
+</details>
+
 </details>
 
 <details><summary><h3>🐬 MySQL（0 問）</h3></summary>
@@ -1219,9 +1241,45 @@ HAVING
 
 </details>
 
-<details><summary><h3>🔴 Oracle（0 問）</h3></summary>
+<details><summary><h3>🔴 Oracle（1 問）</h3></summary>
 
-まだ 🔴 Oracle で解いて載せた問題はありません。
+<details><summary><b>第3章 その1 副問い合わせを使う</b>（1 問）</summary>
+
+<a id="note-sql-3-1-0-oracle"></a>
+
+#### 🔄 問3-1-0 販売数量がゼロの商品を教えてくれ
+
+**問題の要約**
+
+> 上司に頼まれました。  
+> 「ひょっとして全然売れてない商品があるんじゃないか？　今まで一度も販売されたことがない商品の一覧を出してくれ」  
+> 商品テーブルの名前は Products です。今までの販売に関するデータは販売テーブルに入っています。販売テーブルの名前は Sales です。販売テーブルの中に、販売数量は Quantity という列があります。また、2つのテーブルには ProductID があります。さて、どのようにすればいいでしょうか。
+
+**自分の解答（🔴 Oracle）**（2026-12-26 に正解）
+
+```sql
+SELECT
+ *
+FROM
+ Products
+WHERE
+ ProductID NOT IN
+ (
+  SELECT
+   ProductID
+  FROM
+   Sales
+)
+;
+```
+
+**学んだこと**
+
+> ここからさらに難易度が上がった感じがする。
+> これかは含まれないもの、複数のテーブル、これらの要素が組み合わさった問題が出てくる。
+> 早く慣れてスラスラ解けるようになりたい
+
+</details>
 
 </details>
 
