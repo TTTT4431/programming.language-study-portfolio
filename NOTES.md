@@ -56,7 +56,7 @@ print(minutes * 7, '分')
 
 <details><summary><b>📋 どのデータベースで解いたか</b>（押すと開きます。✅ を押すと、その答えへ移動します）</summary>
 
-合計：🪶 SQLite 36 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 2 問 ／ 🟦 SQL Server 0 問
+合計：🪶 SQLite 36 問 ／ 🐬 MySQL 0 問 ／ 🐘 PostgreSQL 0 問 ／ 🔴 Oracle 4 問 ／ 🟦 SQL Server 0 問
 
 <details><summary><b>その4 列の値に対して演算を行う</b>（6 問）</summary>
 
@@ -157,12 +157,14 @@ print(minutes * 7, '分')
 
 </details>
 
-<details><summary><b>第3章 その1 副問い合わせを使う</b>（2 問）</summary>
+<details><summary><b>第3章 その1 副問い合わせを使う</b>（4 問）</summary>
 
 | 問題 | 🪶 SQLite | 🐬 MySQL | 🐘 PostgreSQL | 🔴 Oracle | 🟦 SQL Server |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | 問3-1-0 販売数量がゼロの商品を教えてくれ | – | – | – | [✅](#note-sql-3-1-0-oracle) | – |
 | 問3-1-2 数量 100 以上の売上と顧客名 | – | – | – | [✅](#note-sql-3-1-2-oracle) | – |
+| 問3-1-3 合計 100 個以上売れた商品 | – | – | – | [✅](#note-sql-3-1-3-oracle) | – |
+| 問3-1-4 第1問に最高給与額も表示 | – | – | – | [✅](#note-sql-3-1-4-oracle) | – |
 
 </details>
 
@@ -1214,7 +1216,7 @@ HAVING
 
 </details>
 
-<details><summary><b>第3章 その1 副問い合わせを使う</b>（3 問）</summary>
+<details><summary><b>第3章 その1 副問い合わせを使う</b>（4 問）</summary>
 
 <a id="note-sql-3-1-0"></a>
 
@@ -1244,6 +1246,15 @@ HAVING
 > 問題文からGROUP BYを読み取れなかった。
 > やはり、問題文を省いてきたので慣れるしかないと感じた
 
+<a id="note-sql-3-1-4"></a>
+
+#### 🔄 問3-1-4 第1問に最高給与額も表示
+
+**学んだこと**
+
+> 相関副問合せが複数存在する問題。
+> 最初は戸惑ったが、慣れてくると簡単だと思う。問題文に相関副問合せの問題、の説明があればすぐ解けるんだが、
+
 </details>
 
 </details>
@@ -1260,9 +1271,9 @@ HAVING
 
 </details>
 
-<details><summary><h3>🔴 Oracle（2 問）</h3></summary>
+<details><summary><h3>🔴 Oracle（4 問）</h3></summary>
 
-<details><summary><b>第3章 その1 副問い合わせを使う</b>（2 問）</summary>
+<details><summary><b>第3章 その1 副問い合わせを使う</b>（4 問）</summary>
 
 <a id="note-sql-3-1-0-oracle"></a>
 
@@ -1332,6 +1343,87 @@ WHERE
 
 > この問題文から、（）内のCustomersまで推測しないといけないのは結構難しい。
 > この問題だけなのか、ここから同じような問題でも推測しないといけないのかわからないが、解きながら感覚をつけていきたい
+
+<a id="note-sql-3-1-3-oracle"></a>
+
+#### 🔄 問3-1-3 合計 100 個以上売れた商品
+
+**問題の要約**
+
+> テーブル Products から Sales で Quantity の合計が 100 以上のレコードを取り出し、ProductID、ProductName を表示しなさい。
+
+**自分の解答（🔴 Oracle）**（2026-12-28 に正解）
+
+```sql
+SELECT
+  ProductID
+, ProductName
+FROM
+  Products
+WHERE
+  ProductID IN
+  (
+   SELECT
+     ProductID
+   FROM
+     Sales
+   GROUP BY
+     ProductID
+   HAVING
+     SUM(Quantity) >= 100
+  )
+;
+```
+
+**学んだこと**
+
+> 問題文からGROUP BYを読み取れなかった。
+> やはり、問題文を省いてきたので慣れるしかないと感じた
+
+<a id="note-sql-3-1-4-oracle"></a>
+
+#### 🔄 問3-1-4 第1問に最高給与額も表示
+
+**問題の要約**
+
+> テーブル Employees から各 EmployeeID について、Salary の Amount の最高が 300,000 以上のデータを取り出し、EmployeeID、EmployeeName を表示しながらも  
+> Amount の最高額（別名は「最高給与額」）も表示するよう変更しなさい。←今回の論点
+
+**自分の解答（🔴 Oracle）**（2026-12-29 に正解）
+
+```sql
+SELECT
+  EmployeeID
+, EmployeeName
+, (
+   SELECT
+     MAX( Amount )
+   FROM
+     Salary
+   WHERE
+     EmployeeID = Employees.EmployeeID
+  ) AS 最高給与額
+FROM
+  Employees
+WHERE
+  EmployeeID IN
+  (
+   SELECT
+     EmployeeID
+   FROM
+     Salary
+   GROUP BY
+     EmployeeID
+   HAVING
+     MAX(Amount) >= 300000
+  )
+;
+```
+
+**学んだこと**
+
+> 相関副問合せが複数存在する問題。
+> 最初は戸惑ったが、慣れてくると簡単だと思う。問題文に相関副問合せの問題、の説明があればすぐ解けるんだが、
 
 </details>
 
